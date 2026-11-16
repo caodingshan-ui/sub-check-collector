@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-13T11:15:58.843Z",
+  "generatedAt": "2026-11-16T11:46:16.168Z",
   "sources": 120,
   "fetched": 117,
   "failed": 3,
   "clashProxies": 3000,
-  "uriLines": 3272,
+  "uriLines": 2951,
   "output": "output/collector-sub-urls.txt"
 }
